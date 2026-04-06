@@ -1,0 +1,294 @@
+/* ===================================
+   Appointment Booking Page (opp.css)
+   =================================== */
+
+/* --- Base & Variables --- */
+:root {
+  --primary-color: #3498db;
+  --primary-hover: #2980b9;
+  --success-color: #2ecc71;
+  --warning-color: #f1c40f;
+  --text-dark: #2c3e50;
+  --text-light: #555;
+  --bg-light: #f8f9fa;
+  --white: #ffffff;
+  --border-color: #e0e0e0;
+  --shadow-light: rgba(0, 0, 0, 0.08);
+}
+
+/* --- General Body & Container --- */
+body {
+  font-family: "Tajawal", sans-serif;
+  color: var(--text-dark);
+  direction: rtl;
+  background-color: var(--bg-light);
+}
+
+.booking-container {
+  max-width: 1200px;
+  margin: 2rem auto;
+  padding: 0 1.5rem;
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  gap: 2.5rem;
+}
+
+/* --- Main Content Area --- */
+.booking-details {
+  background-color: var(--white);
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px var(--shadow-light);
+}
+
+/* --- Sidebar Area --- */
+.booking-sidebar {
+  position: sticky;
+  top: 2rem;
+}
+
+/* --- Reusable Card Component --- */
+.card {
+  background-color: var(--white);
+  border-radius: 12px;
+  box-shadow: 0 4px 15px var(--shadow-light);
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+/* --- Provider Card (Sidebar) --- */
+.provider-card {
+  text-align: center;
+}
+
+.provider-card__image {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin: 0 auto 1rem;
+  border: 4px solid var(--border-color);
+}
+
+.provider-card__name {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin: 0;
+}
+
+.provider-card__rating {
+  color: var(--warning-color);
+  margin: 0.5rem 0;
+}
+
+.provider-card__rating .fa-star {
+  margin: 0 2px;
+}
+
+.provider-card__meta {
+  list-style: none;
+  padding: 0;
+  margin: 1rem 0;
+  text-align: right;
+}
+
+.provider-card__meta-item {
+  margin-bottom: 0.5rem;
+  color: var(--text-light);
+}
+
+.provider-card__meta-item i {
+  margin-left: 0.75rem;
+  color: var(--primary-color);
+  width: 20px;
+}
+
+.provider-card__verified {
+  color: var(--success-color);
+  font-weight: 600;
+}
+
+.provider-card__bio {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: var(--text-light);
+  border-top: 1px solid var(--border-color);
+  padding-top: 1rem;
+  margin-top: 1rem;
+  text-align: right;
+}
+
+/* --- Booking Box (Sidebar) --- */
+.booking-box__title {
+  font-size: 1.4rem;
+  margin: 0 0 1rem;
+}
+
+.booking-box__price {
+  font-size: 1.1rem;
+  margin-bottom: 1rem;
+}
+
+
+
+.booking-box__button  {
+  width: 100%;
+  padding: 0.8rem;
+  font-size: 1.1rem;
+  background-color: var(--primary-color);
+  color: var(--white);
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  text-decoration: none;
+  transition: background-color 0.3s ease;
+}
+
+.booking-box__button:hover {
+  background-color: var(--primary-hover);
+}
+
+.booking-box__note {
+  font-size: 0.9rem;
+  color: var(--text-light);
+  text-align: center;
+  margin-top: 1rem;
+}
+
+/* --- Service Info (Main Content) --- */
+.service-info__title {
+  font-size: 2.2rem;
+  margin: 0 0 1rem;
+}
+
+.service-info__price {
+  font-size: 1.2rem;
+  color: var(--primary-color);
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+}
+
+.service-info__description {
+  line-height: 1.7;
+  margin-bottom: 1.5rem;
+}
+
+.service-info__features {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 2rem;
+}
+
+.service-info__feature-item {
+  margin-bottom: 0.5rem;
+}
+
+.service-info__feature-item .fa-check {
+  color: var(--success-color);
+  margin-left: 0.5rem;
+}
+
+.service-info__skills .tag {
+  display: inline-block;
+  background-color: #e9ecef;
+  padding: 0.4rem 0.8rem;
+  border-radius: 5px;
+  margin: 0.25rem;
+}
+
+/* --- Reviews Section --- */
+.reviews__title {
+  border-top: 1px solid var(--border-color);
+  padding-top: 2rem;
+  margin-top: 2rem;
+}
+
+.review-card {
+  border-bottom: 1px solid var(--border-color);
+  padding: 1.5rem 0;
+}
+
+.review-card:last-child {
+  border-bottom: none;
+}
+
+.review-card__author {
+  font-weight: 700;
+}
+
+.review-card__rating {
+  color: var(--warning-color);
+  margin: 0.5rem 0;
+}
+
+/* --- Responsive Adjustments --- */
+@media (max-width: 992px) {
+  .booking-container {
+    grid-template-columns: 1fr;
+  }
+
+  .booking-sidebar {
+    position: static;
+  }
+}
+
+
+/* --- Image Slider (Main Content) --- */
+.image-slider {
+  width: 50%;                  /* Half width */
+  margin: 0 auto 2rem;         /* Centered */
+  position: relative;
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+.image-slider__track {
+  display: flex;
+  transition: transform 0.5s ease-in-out;
+}
+
+.image-slider__slide {
+  min-width: 100%;
+  box-sizing: border-box;
+}
+
+.image-slider__slide img {
+  width: 100%;
+  display: block;
+}
+
+.image-slider__nav {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background-color: rgba(181, 174, 174, 0.384);
+  color: rgb(217, 226, 232);
+  border: none;
+  cursor: pointer;
+  padding: 0.5rem;
+  z-index: 10;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  font-size: 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.image-slider__nav--prev {
+  right: 10px; /* ✅ inside the image container */
+}
+
+.image-slider__nav--next {
+  left: 10px;  /* ✅ inside the image container */
+}
+
+.image-slider__nav:hover {
+  background-color: rgba(0, 0, 0, 0.8);
+}
+/* @media (max-width: 768px) {
+  .image-slider__nav {
+    display: none;
+  }
+} */

@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>منصة حجز الدروس الخصوصية</title>
+
+    <!-- Google Font (Tajawal) -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="opp.css" />
+    <link rel="stylesheet" href="shared/navbar.css" />
+    <script src="shared/include.js"></script>
+  </head>
+
+  <body>
+    <!-- Include shared navigation bar -->
+    <div data-include="shared/navbar.html"></div>
+
+    <!-- ========== MAIN ========= -->
+    <main class="booking-container">
+      <!-- ===== Sidebar ===== -->
+      <aside class="booking-sidebar">
+        <!-- بطاقة المعلم -->
+        <div class="card provider-card">
+          <img src="main/assets/img/user.png" alt="صورة المعلم" class="provider-card__image" />
+          <h2 class="provider-card__name">أ. محمد السنوسي</h2>
+          <div class="provider-card__rating">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star-half-alt"></i>
+            <span>4.9 (189 تقييم)</span>
+          </div>
+          <ul class="provider-card__meta">
+            <li class="provider-card__meta-item"><i class="fas fa-map-marker-alt"></i> طرابلس، ليبيا</li>
+            <li class="provider-card__meta-item"><i class="fas fa-clock"></i> يرد خلال ساعة</li>
+            <li class="provider-card__meta-item"><i class="fas fa-check-circle"></i> 203 حصة مكتملة</li>
+            <li class="provider-card__meta-item"><i class="fas fa-user-plus"></i> عضو منذ 2020</li>
+            <li class="provider-card__meta-item provider-card__verified"><i class="fas fa-shield-alt"></i> معلم موثوق</li>
+          </ul>
+          <p class="provider-card__bio">
+            معلم في مادة الفيزياء والرياضيات، حاصل على شهادة ماجستير من جامعة طرابلس، أقدّم دروس خصوصية للمرحلة الإعدادية والثانوية بأسلوب مبسط وتفاعلي.
+          </p>
+        </div>
+
+        <!-- صندوق الحجز -->
+        <div class="card booking-box">
+          <h3 class="booking-box__title">احجز درسًا خصوصيًا</h3>
+          <div class="booking-box__price">السعر يبدأ من <strong>40 د.ل/ساعة</strong></div>
+          <button class="booking-box__button">احجز الآن</button>
+          <p class="booking-box__note">إلغاء مجاني حتى 24 ساعة قبل الموعد</p>
+        </div>
+      </aside>
+
+      <!-- ===== تفاصيل الخدمة ===== -->
+      <section class="booking-details">
+        <!-- معرض الصور -->
+        <div class="image-slider">
+          <div class="image-slider__track">
+            <div class="image-slider__slide"><img src="main/assets/img/zer.jpeg" alt="صورة من الدرس" /></div>
+            <div class="image-slider__slide"><img src="main/assets/img/un.jpeg" alt="شرح عملي" /></div>
+          </div>
+          <button class="image-slider__nav image-slider__nav--prev">&#10094;</button>
+          <button class="image-slider__nav image-slider__nav--next">&#10095;</button>
+        </div>
+
+        <!-- معلومات الدرس -->
+        <div class="service-info">
+          <h1 class="service-info__title">دروس خصوصية في الفيزياء والرياضيات</h1>
+          <div class="service-info__price">40 د.ل/ساعة (مدة الدرس: 1-2 ساعة)</div>
+          <p class="service-info__description">
+            أقدّم دروس خصوصية فردية في الفيزياء والرياضيات للمرحلة الإعدادية والثانوية. أستخدم طرق حديثة في الشرح لضمان استيعاب المفاهيم وحل الأسئلة الوزارية.
+          </p>
+          <h3 class="section-title">يشمل الدرس:</h3>
+          <ul class="service-info__features">
+            <li class="service-info__feature-item"><i class="fas fa-check"></i> شرح نظري + تطبيق عملي</li>
+            <li class="service-info__feature-item"><i class="fas fa-check"></i> مراجعة مستمرة قبل الامتحانات</li>
+            <li class="service-info__feature-item"><i class="fas fa-check"></i> أسئلة تجريبية + أوراق عمل</li>
+            <li class="service-info__feature-item"><i class="fas fa-check"></i> إمكانية التواصل أونلاين عبر Zoom</li>
+          </ul>
+          <div class="service-info__skills">
+            <h3 class="section-title">المجالات التي أدرّسها</h3>
+            <span class="tag">الفيزياء</span>
+            <span class="tag">الرياضيات</span>
+            <span class="tag">الهندسة</span>
+            <span class="tag">الكهرباء والمغناطيسية</span>
+          </div>
+        </div>
+
+        <!-- قسم التقييمات -->
+        <div class="reviews">
+          <h2 class="reviews__title">آراء الطلاب (189)</h2>
+          <div class="review-card">
+            <p class="review-card__author">آية بن عامر</p>
+            <div class="review-card__rating">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+            </div>
+            <p>الشرح كان ممتاز وساعدني نفهم الدروس اللي كانت صعبة علي، جزاك الله خير.</p>
+          </div>
+          <div class="review-card">
+            <p class="review-card__author">معتز الورفلي</p>
+            <div class="review-card__rating">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+            </div>
+            <p>معلم متفهم وصبور، استفدت منه جداً في التحضير للامتحان النهائي.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- JavaScript -->
+    <script src="opp.js"></script>
+    <script src="shared/navbar.js"></script>
+  </body>
+</html>

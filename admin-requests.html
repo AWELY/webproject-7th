@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>إدارة طلبات الانضمام - لوحة التحكم</title>
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link rel="stylesheet" href="shared/navbar.css" />
+  <link rel="stylesheet" href="admin-requests.css" />
+</head>
+<body>
+  <div data-include="shared/navbar.html"></div>
+
+  <main class="admin-page">
+    <header class="page-header">
+      <h1>طلبات الانضمام المعلقة</h1>
+      <p>مراجعة وقبول أو رفض طلبات مقدمي الخدمات الجدد.</p>
+    </header>
+
+    <section id="requests-container" class="requests-container">
+      <!-- Sample Request 1 -->
+      <div class="request-card">
+        <div class="request-header">
+          <h3 class="applicant-name">أحمد الراشد</h3>
+          <span class="applicant-email">ahmad.alrashid@example.com</span>
+        </div>
+        <div class="request-body">
+          <p><strong>المجال:</strong> <span class="tag category-medical">طب</span></p>
+          <p><strong>الخدمة:</strong> طبيب عام</p>
+          <p class="applicant-bio">طبيب عام بخبرة 5 سنوات في عيادات الرعاية الأولية. أبحث عن فرصة لتقديم استشارات عبر الإنترنت.</p>
+        </div>
+        <div class="request-actions">
+          <button class="action-btn reject-btn">رفض</button>
+          <button class="action-btn accept-btn">قبول</button>
+        </div>
+      </div>
+
+      <!-- Sample Request 2 -->
+      <div class="request-card">
+        <div class="request-header">
+          <h3 class="applicant-name">نورة عبدالله</h3>
+          <span class="applicant-email">noura.a@example.com</span>
+        </div>
+        <div class="request-body">
+          <p><strong>المجال:</strong> <span class="tag category-design">تصميم</span></p>
+          <p><strong>الخدمة:</strong> مصممة شعارات</p>
+          <p class="applicant-bio">مصممة متخصصة في الهويات البصرية للشركات الناشئة. يمكنكم الاطلاع على أعمالي: behance.net/noura</p>
+        </div>
+        <div class="request-actions">
+          <button class="action-btn reject-btn">رفض</button>
+          <button class="action-btn accept-btn">قبول</button>
+        </div>
+      </div>
+
+      <!-- Sample Request 3 -->
+      <div class="request-card">
+        <div class="request-header">
+          <h3 class="applicant-name">سالم المحمدي</h3>
+          <span class="applicant-email">salem.m@example.com</span>
+        </div>
+        <div class="request-body">
+          <p><strong>المجال:</strong> <span class="tag category-educational">تعليم</span></p>
+          <p><strong>الخدمة:</strong> مدرس فيزياء</p>
+          <p class="applicant-bio">ماجستير في الفيزياء وخبرة 10 سنوات في تدريس المناهج الثانوية والجامعية.</p>
+        </div>
+        <div class="request-actions">
+          <button class="action-btn reject-btn">رفض</button>
+          <button class="action-btn accept-btn">قبول</button>
+        </div>
+      </div>
+
+    </section>
+  </main>
+
+  <script src="shared/include.js"></script>
+  <script src="shared/navbar.js"></script>
+  <script src="admin-requests.js"></script>
+</body>
+</html>

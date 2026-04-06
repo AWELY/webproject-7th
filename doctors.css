@@ -1,0 +1,157 @@
+/* ===================================
+   Doctors Page Styles (doctors.css)
+   =================================== */
+
+/* --- Base & Variables --- */
+:root {
+  --primary-color: #3498db;
+  --primary-hover: #2980b9;
+  --accent-color: #e74c3c;
+  --text-dark: #2c3e50;
+  --text-light: #555;
+  --bg-light: #f8f9fa;
+  --white: #ffffff;
+  --border-color: #e0e0e0;
+  --shadow-light: rgba(0, 0, 0, 0.08);
+  --shadow-focus: rgba(0, 0, 0, 0.12);
+}
+
+/* --- General Body & Container --- */
+body {
+  font-family: "Tajawal", sans-serif;
+  color: var(--text-dark);
+  direction: rtl;
+  background-color: var(--bg-light);
+}
+
+.doctors-container {
+  max-width: 1200px;
+  margin: 2rem auto;
+  padding: 2rem 1.5rem;
+}
+
+.doctors-title {
+  text-align: center;
+  font-size: 2.5rem;
+  color: var(--text-dark);
+  margin-bottom: 1rem;
+}
+
+.doctors-subtitle {
+  text-align: center;
+  font-size: 1.1rem;
+  color: var(--text-light);
+  margin-bottom: 3rem;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* --- Doctors Grid --- */
+.doctors-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+/* --- Doctor Card (BEM Block) --- */
+.doctor-card {
+  background-color: var(--white);
+  border-radius: 12px;
+  box-shadow: 0 4px 15px var(--shadow-light);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.doctor-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 25px var(--shadow-focus);
+}
+
+.doctor-card__image-container {
+  width: 100%;
+  height: 220px;
+  overflow: hidden;
+}
+
+.doctor-card__image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.doctor-card:hover .doctor-card__image {
+  transform: scale(1.05);
+}
+
+.doctor-card__content {
+  padding: 1.5rem;
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.doctor-card__title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--text-dark);
+  margin: 0 0 0.75rem;
+}
+
+.doctor-card__description {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--text-light);
+  margin: 0 0 1.5rem;
+  flex-grow: 1;
+}
+
+.doctor-card__footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: auto; /* Pushes to the bottom */
+  padding-top: 1rem;
+  border-top: 1px solid var(--border-color);
+}
+
+.doctor-card__button {
+  background-color: var(--primary-color);
+  color: var(--white);
+  padding: 0.6rem 1.5rem;
+  border-radius: 50px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: background-color 0.3s ease;
+  border: none;
+  cursor: pointer;
+}
+
+.doctor-card__button:hover {
+  background-color: var(--primary-hover);
+}
+
+.doctor-card__availability {
+  font-size: 0.9rem;
+  color: var(--accent-color);
+  font-weight: 600;
+}
+
+/* --- Responsive Adjustments --- */
+@media (max-width: 768px) {
+  .doctors-container {
+    padding: 1.5rem 1rem;
+    margin: 1rem;
+  }
+
+  .doctors-title {
+    font-size: 2.2rem;
+  }
+
+  .doctors-grid {
+    grid-template-columns: 1fr; /* Single column */
+  }
+}

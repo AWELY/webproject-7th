@@ -1,0 +1,127 @@
+/* ===================================
+   Login Page Styles (login.css)
+   =================================== */
+
+/* --- Base & Variables --- */
+:root {
+  --primary-color: #3498db;
+  --primary-hover: #2980b9;
+  --text-dark: #2c3e50;
+  --text-light: #555;
+  --white: #ffffff;
+  --bg-light: #f8f9fa;
+  --border-color: #dcdcdc;
+  --error-color: #e74c3c;
+  --shadow-color: rgba(0, 0, 0, 0.1);
+}
+
+/* --- Body & Page Layout --- */
+body {
+  font-family: "Tajawal", sans-serif;
+  background-color: var(--bg-light);
+  color: var(--text-dark);
+  direction: rtl;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  margin: 0;
+}
+
+.login-page {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  flex-grow: 1;
+  padding: 2rem;
+}
+
+/* --- Login Card (BEM Block) --- */
+.login-card {
+  background-color: var(--white);
+  padding: 2.5rem 3rem;
+  border-radius: 12px;
+  box-shadow: 0 8px 30px var(--shadow-color);
+  width: 100%;
+  max-width: 450px;
+  text-align: center;
+}
+
+.login-card__title {
+  font-size: 2.2rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  color: var(--text-dark);
+}
+
+.login-card__subtitle {
+  font-size: 1rem;
+  color: var(--text-light);
+  margin-bottom: 2.5rem;
+}
+
+/* --- Form Elements --- */
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.login-form__input {
+  width: 100%;
+  padding: 0.9rem 1rem;
+  font-size: 1rem;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.login-form__input::placeholder {
+  color: #999;
+}
+
+.login-form__input:focus {
+  outline: none;
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 3px rgba(52, 152, 219, 0.2);
+}
+
+.login-form__button {
+  background-color: var(--primary-color);
+  color: var(--white);
+  padding: 0.9rem 1.5rem;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  width: 100%;
+}
+
+.login-form__button:hover {
+  background-color: var(--primary-hover);
+}
+
+/* --- Footer/Links --- */
+.login-card__footer {
+  margin-top: 2rem;
+  font-size: 0.9rem;
+}
+
+.login-card__link {
+  color: var(--primary-color);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.login-card__link:hover {
+  text-decoration: underline;
+}
+
+
+@media (max-width: 480px) {
+  .login-card {
+    padding: 2rem;
+  }
+}

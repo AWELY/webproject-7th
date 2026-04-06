@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>منصة حجز المواعيد</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="doctors.css" />
+    <link rel="stylesheet" href="shared/navbar.css" />
+    <script src="shared/include.js"></script>
+    <script src="shared/navbar.js"></script>
+  </head>
+  <body>
+    <div data-include="shared/navbar.html"></div>
+
+    <main class="main-content">
+      <div class="doctors-container">
+        <h1 class="doctors-title">الأطباء والعيادات</h1>
+        <p class="doctors-subtitle">
+          ابحث عن أفضل الأطباء والعيادات المتخصصة واحجز موعدك بسهولة.
+        </p>
+
+        <div class="doctors-grid">
+          <!-- Doctor Card 1: Dental Clinic -->
+          <div class="doctor-card">
+            <div class="doctor-card__image-container">
+              <img
+                class="doctor-card__image"
+                src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80"
+                alt="عيادة الأسنان"
+              />
+            </div>
+            <div class="doctor-card__content">
+              <h2 class="doctor-card__title">عيادة الأسنان</h2>
+              <p class="doctor-card__description">
+                فحص وتنظيف الأسنان، علاج اللثة، حشوات تجميلية، وتركيبات ثابتة
+                ومتحركة.
+              </p>
+              <div class="doctor-card__footer">
+                <span class="doctor-card__availability"
+                  >متاح من 11ص - 8م</span
+                >
+                <a href="opp.html" class="doctor-card__button">حجز موعد</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Doctor Card 2: Ophthalmology Clinic -->
+          <div class="doctor-card">
+            <div class="doctor-card__image-container">
+              <img
+                class="doctor-card__image"
+                src="https://images.unsplash.com/photo-1504439468489-c8920d796a29?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80"
+                alt="فحص النظر"
+              />
+            </div>
+            <div class="doctor-card__content">
+              <h2 class="doctor-card__title">عيادة العيون</h2>
+              <p class="doctor-card__description">
+                فحص قوة الإبصار، قياس ضغط العين، والكشف المبكر عن أمراض العيون
+                الشائعة.
+              </p>
+              <div class="doctor-card__footer">
+                <span class="doctor-card__availability"
+                  >متاح من 9ص - 6م</span
+                >
+                <a href="opp.html" class="doctor-card__button">حجز موعد</a>
+              </div>
+            </div>
+          </div>
+
+
+          <div class="doctor-card">
+            <div class="doctor-card__image-container">
+              <img
+                class="doctor-card__image"
+                src="https://images.onlymyhealth.com//imported/images/2023/January/25_Jan_2023/main_yes.jpg"
+                alt="العلاج الطبيعي"
+              />
+            </div>
+            <div class="doctor-card__content">
+              <h2 class="doctor-card__title">العلاج الطبيعي</h2>
+              <p class="doctor-card__description">
+                جلسات علاج طبيعي متخصصة لآلام الظهر والمفاصل وإعادة التأهيل بعد
+                الإصابات.
+              </p>
+              <div class="doctor-card__footer">
+                <span class="doctor-card__availability"
+                  >متاح من 8ص - 4م</span
+                >
+                <a href="opp.html" class="doctor-card__button">حجز موعد</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <script src="shared/navbar.js"></script>
+</body>
+</html>

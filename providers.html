@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>مقدمو الخدمات - المنصة</title>
+  <link rel="icon" type="image/jpeg" href="main/assets/img/logo.png" />
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link rel="stylesheet" href="shared/navbar.css" />
+  <link rel="stylesheet" href="providers.css" />
+
+</head>
+<body>
+  <div data-include="shared/navbar.html"></div>
+
+  <main class="providers-page">
+    <header class="page-header">
+      <h1>ابحث عن مقدم الخدمة المثالي</h1>
+      <p>استخدم الفلاتر للعثور على المحترف الذي تحتاجه</p>
+    </header>
+
+    <section class="filter-section">
+      <div class="search-wrapper">
+        <i class="fas fa-search search-icon"></i>
+        <input type="text" id="searchInput" class="search-input" placeholder="ابحث بالاسم أو التخصص...">
+      </div>
+      <div class="filter-container">
+        <button class="filter-btn active" data-filter="all">الكل</button>
+        <button class="filter-btn" data-filter="doctor">أطباء</button>
+        <button class="filter-btn" data-filter="teacher">معلمون</button>
+        <button class="filter-btn" data-filter="designer">مصممون</button>
+      </div>
+    </section>
+
+    <section class="providers-grid">
+      <!-- Sample Cards -->
+      <div class="provider-card" data-category="doctor">
+        <img src="main/assets/img/doctor.png" alt="صورة الطبيب" class="provider-image">
+        <div class="provider-info">
+          <h3>د. أحمد المصري</h3>
+          <p class="provider-specialty">طبيب أسنان</p>
+          <p class="provider-bio">خبرة 15 عامًا في طب وجراحة الفم والأسنان.</p>
+          <div class="availability">متاح من 9 صباحًا</div>
+          <button class="book-btn"><a href="opp.html">احجز الآن</a></button>
+        </div>
+      </div>
+
+      <div class="provider-card" data-category="teacher">
+        <img src="main/assets/img/teacher.jpg" alt="صورة المعلمة" class="provider-image">
+        <div class="provider-info">
+          <h3>أ. فاطمة علي</h3>
+          <p class="provider-specialty">معلمة لغة إنجليزية</p>
+          <p class="provider-bio">متخصصة في التحضير لاختبارات TOEFL و IELTS.</p>
+          <div class="availability">متاحة من 4 عصرًا</div>
+          <button class="book-btn">احجز الآن</button>
+        </div>
+      </div>
+
+      <div class="provider-card" data-category="designer">
+        <img src="main/assets/img/designer.jpg" alt="صورة المصمم" class="provider-image">
+        <div class="provider-info">
+          <h3>م. خالد المهيري</h3>
+          <p class="provider-specialty">مصمم واجهات (UI/UX)</p>
+          <p class="provider-bio">مصمم متخصص في تجربة المستخدم وتصميم التطبيقات.</p>
+          <div class="availability">متاح من 10 صباحًا</div>
+          <button class="book-btn">احجز الآن</button>
+        </div>
+      </div>
+
+      <div class="provider-card" data-category="doctor">
+        <img src="main/assets/img/doctor.png" alt="صورة الطبيبة" class="provider-image">
+        <div class="provider-info">
+          <h3>د. سارة القاسمي</h3>
+          <p class="provider-specialty">طبيبة أطفال</p>
+          <p class="provider-bio">متخصصة في صحة الأطفال وحديثي الولادة.</p>
+          <div class="availability">متاحة من 11 صباحًا</div>
+          <button class="book-btn">احجز الآن</button>
+        </div>
+      </div>
+
+      <div class="provider-card" data-category="teacher">
+        <img src="main/assets/img/mteacher.jpg" alt="صورة المعلم" class="provider-image">
+        <div class="provider-info">
+          <h3>أ. يوسف النعيمي</h3>
+          <p class="provider-specialty">مدرس رياضيات</p>
+          <p class="provider-bio">تبسيط المفاهيم الرياضية للمرحلة الثانوية.</p>
+          <div class="availability">متاح من 5 مساءً</div>
+          <button class="book-btn">احجز الآن</button>
+        </div>
+      </div>
+
+      <div class="provider-card" data-category="designer">
+        <img src="main/assets/img/women.avif" alt="صورة المصممة" class="provider-image">
+        <div class="provider-info">
+          <h3>م. ليلى العامري</h3>
+          <p class="provider-specialty">مصممة جرافيك</p>
+          <p class="provider-bio">خبيرة في تصميم الهويات البصرية والعلامات التجارية.</p>
+          <div class="availability">متاحة من 9 صباحًا</div>
+          <button class="book-btn">احجز الآن</button>
+        </div>
+      </div>
+
+    </section>
+  </main>
+
+  <script src="shared/include.js"></script>
+  <script src="shared/navbar.js"></script>
+  <script src="providers.js"></script>
+</body>
+</html>

@@ -1,0 +1,132 @@
+/* ===================================
+   Service Details Page (detiles.css)
+   =================================== */
+
+/* --- Base & Variables --- */
+:root {
+  --primary-color: #3498db;
+  --primary-hover: #2980b9;
+  --text-dark: #2c3e50;
+  --text-light: #555;
+  --bg-light: #f8f9fa;
+  --white: #ffffff;
+  --border-color: #e0e0e0;
+  --shadow-light: rgba(0, 0, 0, 0.08);
+}
+
+/* --- General Body & Container --- */
+body {
+  font-family: "Tajawal", sans-serif;
+  color: var(--text-dark);
+  direction: rtl;
+  background-color: var(--bg-light);
+}
+
+.details-section {
+  max-width: 960px;
+  margin: 3rem auto;
+  padding: 2rem;
+}
+
+.details-title {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.details-title__subheading {
+  font-size: 1.2rem;
+  color: var(--primary-color);
+  font-weight: 600;
+}
+
+.details-title__heading {
+  font-size: 2.8rem;
+  color: var(--text-dark);
+  margin-top: 0.5rem;
+}
+
+/* --- Details Card (BEM Block) --- */
+.details-card {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 3rem;
+  align-items: center;
+  background-color: var(--white);
+  padding: 2.5rem;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px var(--shadow-light);
+}
+
+.details-card__image-container {
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.details-card__image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.details-card__content {
+  display: flex;
+  flex-direction: column;
+}
+
+.details-card__title {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+}
+
+.details-card__meta {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 2rem;
+}
+
+.details-card__meta-item {
+  font-size: 1.1rem;
+  color: var(--text-light);
+  margin-bottom: 1rem;
+  display: flex;
+  align-items: center;
+}
+
+.details-card__meta-item i {
+  color: var(--primary-color);
+  margin-left: 0.75rem; /* For RTL, this is margin-inline-end */
+  width: 20px;
+}
+
+.details-card__button {
+  background-color: var(--primary-color);
+  color: var(--white);
+  padding: 0.8rem 2rem;
+  border-radius: 50px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: background-color 0.3s ease;
+  border: none;
+  cursor: pointer;
+  font-size: 1.1rem;
+  align-self: flex-start;
+}
+
+.details-card__button:hover {
+  background-color: var(--primary-hover);
+}
+
+/* --- Responsive Adjustments --- */
+@media (max-width: 768px) {
+  .details-card {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    padding: 1.5rem;
+  }
+
+  .details-title__heading {
+    font-size: 2.2rem;
+  }
+}

@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>منصة حجز المواعيد</title>
+    <link rel="icon" type="image/jpeg" href="main/assets/img/logo.png" />
+
+    <!-- Google Font (Tajawal) -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+
+    <!-- Page & Shared CSS -->
+    <link rel="stylesheet" href="index.css" />
+    <link rel="stylesheet" href="shared/navbar.css" />
+
+    <!-- Shared Scripts -->
+    <script src="shared/include.js"></script>
+  </head>
+  <body>
+    <!-- Include shared navigation bar -->
+    <div data-include="shared/navbar.html"></div>
+
+    <!-- Hero Section -->
+    <header class="hero">
+      <div class="landing-container hero__content">
+        <h1 class="hero__title">
+          مرحباً بك في <span class="highlight">منصة</span> حجز المواعيد
+        </h1>
+        <p class="hero__subtitle">
+          احجز خدمتك الآن بسهولة واحترافية مع أفضل مقدمي الخدمات
+        </p>
+        <a href="#services" class="hero__cta-button">اكتشف الخدمات</a>
+      </div>
+    </header>
+
+    <!-- Categories Section -->
+    <section id="categories" class="section">
+      <div class="landing-container">
+        <div class="section__title">
+          <h2>التصنيفات</h2>
+          <p>اختر المجال الذي ترغب في حجز موعد فيه</p>
+        </div>
+        <div class="categories__grid">
+          <div class="category-card">
+            <i class="fas fa-plus-circle category-card__icon"></i>
+            <h3 class="category-card__title">تقديم خدمة</h3>
+            <p class="category-card__description">
+              اقترح خدمة جديدة وسنعمل على إضافتها.
+            </p>
+            <a
+              href="provide-service.html"
+              class="service-card__button"
+              style="margin-top: 1rem"
+              >قدّم خدمتك</a
+            >
+          </div>
+          <div class="category-card">
+            <i class="fas fa-drafting-compass category-card__icon"></i>
+            <h3 class="category-card__title">الهندسة</h3>
+            <p class="category-card__description">
+              استشارات هندسية، تصميمات معمارية، وخطط إنشائية.
+            </p>
+          </div>
+          <div class="category-card">
+            <i class="fas fa-heartbeat category-card__icon"></i>
+            <h3 class="category-card__title">الطب</h3>
+            <p class="category-card__description">
+              مواعيد مع الأطباء، فحوصات طبية، واستشارات تخصصية.
+            </p>
+          </div>
+          <div class="category-card">
+            <i class="fas fa-gavel category-card__icon"></i>
+            <h3 class="category-card__title">القانون</h3>
+            <p class="category-card__description">
+              استشارات قانونية، محاماة، وخدمات العقود.
+            </p>
+          </div>
+          <div class="category-card">
+            <i class="fas fa-chart-line category-card__icon"></i>
+            <h3 class="category-card__title">الاستشارات المالية</h3>
+            <p class="category-card__description">
+              إدارة أموال، ضرائب، واستثمار.
+            </p>
+          </div>
+          <div class="category-card">
+            <i class="fas fa-graduation-cap category-card__icon"></i>
+            <h3 class="category-card__title">التعليم والتدريب</h3>
+            <p class="category-card__description">
+              كورسات، ورش عمل، وجلسات تعليمية.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section section--light-bg">
+      <div class="landing-container">
+        <div class="section__title">
+          <h2>الخدمات المتاحة</h2>
+          <p>اختر الخدمة واحجز موعدك الآن</p>
+        </div>
+        <div class="services__grid">
+          <div class="service-card">
+            <img
+              src="main/assets/img/eng.jpeg"
+              alt="استشارة هندسية"
+              class="service-card__image"
+            />
+            <div class="service-card__content">
+              <h3 class="service-card__title">استشارة هندسية</h3>
+              <p class="service-card__availability">
+                متاح من 10 صباحاً إلى 6 مساءً
+              </p>
+              <a href="doctors.html" class="service-card__button">حجز موعد</a>
+            </div>
+          </div>
+          <div class="service-card">
+            <img
+              src="main/assets/img/medical.jpeg"
+              alt="فحص طبي عام"
+              class="service-card__image"
+            />
+            <div class="service-card__content">
+              <h3 class="service-card__title">فحص طبي عام</h3>
+              <p class="service-card__availability">
+                متاح من 9 صباحاً إلى 4 مساءً
+              </p>
+              <a href="doctors.html" class="service-card__button">حجز موعد</a>
+            </div>
+          </div>
+          <div class="service-card">
+            <img
+              src="main/assets/img/leg.jpeg"
+              alt="استشارة قانونية"
+              class="service-card__image"
+            />
+            <div class="service-card__content">
+              <h3 class="service-card__title">استشارة قانونية</h3>
+              <p class="service-card__availability">
+                متاح من 12 ظهراً إلى 8 مساءً
+              </p>
+              <a href="doctors.html" class="service-card__button">حجز موعد</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Call to Action Section -->
+    <section class="section">
+      <div class="landing-container">
+        <div class="cta">
+          <h2 class="cta__title">انضم الآن وابدأ حجز مواعيدك بسهولة!</h2>
+          <a href="login.html" class="cta__button">ابدأ الآن</a>
+        </div>
+      </div>
+    </section>
+    <div class="contact-container">
+      <h1 class="contact-title">تواصل معنا</h1>
+      <p class="contact-subtitle">
+        تابعنا على شبكات التواصل الاجتماعي لتبقى على اطلاع بآخر الأخبار والعروض.
+      </p>
+      <ul class="social-links">
+        <li class="social-links__item social-links__item--facebook">
+          <a href="#">
+            <i class="fab fa-facebook-f social-links__icon"></i>
+            <span>فيسبوك</span>
+          </a>
+        </li>
+        <li class="social-links__item social-links__item--twitter">
+          <a href="#">
+            <i class="fab fa-twitter social-links__icon"></i>
+            <span>تويتر</span>
+          </a>
+        </li>
+        <li class="social-links__item social-links__item--google">
+          <a href="#">
+            <i class="fab fa-google-plus-g social-links__icon"></i>
+            <span>جوجل</span>
+          </a>
+        </li>
+        <li class="social-links__item social-links__item--instagram">
+          <a href="#">
+            <i class="fab fa-instagram social-links__icon"></i>
+            <span>انستغرام</span>
+          </a>
+        </li>
+      </ul>
+    </div>
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="landing-container footer__content">
+        <p class="footer__copyright">
+          جميع الحقوق محفوظة &copy; 2025 لمنصة حجز المواعيد
+        </p>
+      </div>
+    </footer>
+
+    <script src="shared/navbar.js"></script>
+  </body>
+</html>

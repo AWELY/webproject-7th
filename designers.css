@@ -1,0 +1,143 @@
+/* ===================================
+   Designers Page (designers.css)
+   =================================== */
+
+/* --- Base & Variables --- */
+:root {
+  --primary-color: #8e44ad; /* Purple theme for designers */
+  --primary-hover: #732d91;
+  --accent-color: #e74c3c;
+  --text-dark: #2c3e50;
+  --text-light: #555;
+  --bg-light: #f8f9fa;
+  --white: #ffffff;
+  --border-color: #e0e0e0;
+  --shadow-light: rgba(0, 0, 0, 0.08);
+  --shadow-focus: rgba(0, 0, 0, 0.12);
+}
+
+/* --- General Body & Layout --- */
+body {
+  font-family: "Tajawal", sans-serif;
+  background-color: var(--bg-light);
+  color: var(--text-dark);
+  direction: rtl;
+}
+
+.main-content {
+  max-width: 1200px;
+  margin: 2rem auto;
+  padding: 0 1.5rem;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 3rem;
+  color: var(--text-dark);
+}
+
+/* --- Designers Grid --- */
+.designers-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+/* --- Designer Card (Styled like Doctor Card) --- */
+.designer-card {
+  background-color: var(--white);
+  border-radius: 12px;
+  box-shadow: 0 4px 15px var(--shadow-light);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.designer-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 25px var(--shadow-focus);
+}
+
+.designer-card__image-container {
+  width: 100%;
+  height: 220px;
+  overflow: hidden;
+}
+
+.designer-card__image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.designer-card:hover .designer-card__image {
+  transform: scale(1.05);
+}
+
+.designer-card__content {
+  padding: 1.5rem;
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.designer-card__name {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--text-dark);
+  margin: 0 0 0.75rem;
+}
+
+.designer-card__specialty {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--text-light);
+  margin: 0 0 1.5rem;
+  flex-grow: 1;
+}
+
+.designer-card__footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: auto;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border-color);
+}
+
+.designer-card__button {
+  background-color: var(--primary-color);
+  color: var(--white);
+  padding: 0.6rem 1.5rem;
+  border-radius: 50px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: background-color 0.3s ease;
+  border: none;
+  cursor: pointer;
+}
+
+.designer-card__button:hover {
+  background-color: var(--primary-hover);
+}
+
+.designer-card__availability {
+  font-size: 0.9rem;
+  color: var(--accent-color);
+  font-weight: 600;
+}
+
+/* --- Responsive --- */
+@media (max-width: 768px) {
+  .section-title {
+    font-size: 2rem;
+  }
+
+  .designers-grid {
+    grid-template-columns: 1fr;
+  }
+}
